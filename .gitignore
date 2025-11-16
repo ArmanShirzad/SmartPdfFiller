@@ -11,10 +11,17 @@ temp/
 *.db
 *.sqlite
 .env
+.env.local
 info.json
+info2.json
 *.pdf
 !requirements.txt
 node_modules/
 dist/
 build/
 *.egg-info/
+# Never commit API keys or secrets
+*secret*
+*key*
+*.pem
+*.key
